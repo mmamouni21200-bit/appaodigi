@@ -1,0 +1,57 @@
+/* =============================================
+   ESTILS GLOBALS DE L'APLICACIÓ
+   ============================================= */
+
+/* Reset bàsic */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Variables de color */
+:root {
+  --color-bg: #0a0a0f;
+  --color-surface: #13131a;
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-accent: #F59E0B;
+  --color-accent-hover: #FBBF24;
+  --color-success: #10B981;
+  --color-danger: #EF4444;
+  --color-text: #ffffff;
+  --color-text-muted: rgba(255, 255, 255, 0.5);
+}
+
+/* Tipografia base */
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar personalitzada */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Selecció de text */
+::selection {
+  background: rgba(245, 158, 11, 0.3);
+  color: white;
+}
